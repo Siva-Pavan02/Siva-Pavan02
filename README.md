@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Siva Pavan</h1>
-<h3 align="center">Full Stack Developer (MERN) | Data Science | GenAI</h3>
+<h3 align="center">Full Stack Developer (MERN) | Data Analyst | GenAI</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=siva-pavan02&label=Profile%20Views&color=0e75b6&style=flat" />
